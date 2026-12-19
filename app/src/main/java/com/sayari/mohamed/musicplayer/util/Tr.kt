@@ -31,7 +31,7 @@ object Tr {
 
     fun t(s: String): String {
         if (lang == "ar" || s.isEmpty() || !arabic.containsMatchIn(s)) return s
-        val key = "\$lang|\$s"
+        val key = "$lang|$s"
         cache[key]?.let { return it }
         val idx = if (lang == "fr") 0 else 1
         var out: String
