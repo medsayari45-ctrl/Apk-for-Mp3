@@ -2141,8 +2141,7 @@ class MainActivity : AppCompatActivity() {
         if (l.isEmpty()) {
             lyricViews = emptyList()
             lyricsBox.addView(message(
-                msg ?: "لا توجد كلمات لهذه الأغنية
-اضغط 📂 لاستيراد ملف .lrc"))
+                msg ?: "لا توجد كلمات لهذه الأغنية\nاضغط 📂 لاستيراد ملف .lrc"))
             return
         }
         val timed = l.any { it.t >= 0 }
