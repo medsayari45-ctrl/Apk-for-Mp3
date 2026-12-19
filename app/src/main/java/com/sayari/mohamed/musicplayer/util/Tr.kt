@@ -238,12 +238,9 @@ object Tr {
         e("تم تغيير الغلاف", "Pochette modifiée", "Cover changed")
         e("الكلمات", "Paroles", "Lyrics")
         e("جارٍ التحميل…", "Chargement…", "Loading…")
-        e("لا توجد كلمات لهذه الأغنية
-اضغط 📂 لاستيراد ملف .lrc",
-            "Pas de paroles pour ce titre
-Appuyez sur 📂 pour importer un fichier .lrc",
-            "No lyrics for this song
-Tap 📂 to import an .lrc file")
+        e("لا توجد كلمات لهذه الأغنية\nاضغط 📂 لاستيراد ملف .lrc",
+            "Pas de paroles pour ce titre\nAppuyez sur 📂 pour importer un fichier .lrc",
+            "No lyrics for this song\nTap 📂 to import an .lrc file")
         e("الملف لا يحتوي كلمات", "Le fichier ne contient pas de paroles", "The file has no lyrics")
         e("تم استيراد الكلمات", "Paroles importées", "Lyrics imported")
         e("تعذّر قراءة الملف", "Impossible de lire le fichier", "Couldn't read the file")
